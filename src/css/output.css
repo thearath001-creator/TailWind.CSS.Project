@@ -2753,8 +2753,7 @@ html {
     --page-scroll-transition-on: background-color 0.3s ease-out;
     transition: var(--page-scroll-transition);
     scrollbar-gutter: var(--page-scroll-gutter, unset);
-    scrollbar-gutter: if(style(--page-has-scroll: 1): var(--page-scroll-gutter, unset) ; else: unset);
-  }
+}
   @keyframes set-page-has-scroll {
     0%, to {
       --page-has-scroll: 1;
